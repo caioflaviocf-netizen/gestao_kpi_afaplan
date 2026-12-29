@@ -1,0 +1,1 @@
+web: gunicorn sistema_gestao_kpi_afaplan_whatsapp_rh_v17:app --bind 0.0.0.0:$PORT --workers 2 --threads 4 --timeout 120
