@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Deploy Sistema Gestao KPI Afaplan v17"
+git branch -M main
+git remote add origin https://github.com/caioflaviocf-netizen/gestao_kpi_afaplan.git
+git push -u origin main
